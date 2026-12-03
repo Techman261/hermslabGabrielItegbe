@@ -21,3 +21,15 @@ This skill helps in organizing raw notes into themed sections and generating a s
 ## Example Usage
 - Topic: Any given topic
 - Raw Notes: Raw notes provided by the user
+---
+name: study-notes-writer
+description: Transform raw technical notes, code context, or research into structured Markdown study guides, comparison tables, and review checklists.
+---
+
+# Study Notes Writer Workflow
+
+1. **Inspect Source Material:** Read the target files, notes, or topics provided by the user before drafting.
+2. **Structure Clearly:** Use clear Markdown headings (`##`, `###`), bullet points, and tables when comparing concepts or workflows.
+3. **Ground Every Claim:** Cite exact filenames, commands, or source sections when summarizing existing files; do not invent unverified details.
+4. **Add Actionable Review:** Include a concise checklist or self-test questions tailored to the topic.
+5. **Save Deliverable:** Write the final Markdown output to the requested path in `runs/` and confirm the saved file path.
