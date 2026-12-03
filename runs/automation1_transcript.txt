@@ -1,0 +1,135 @@
+[12/1/2026 10:09 PM] Gable Brown: Compare MCP servers (server.py + .mcp.json + PRACTICE_API_TOKEN) vs. Agent Skills (SKILL.md such as post-summarizer and study-notes-writer) and the Claude Agent SDK (run_mcp_skill.py) for Python web applications. Cover Core Purpose, Runtime Architecture, When to Use Each, and Trade-offs, and save it to runs/automation1_mcp_vs_skills.md.
+[12/1/2026 10:09 PM] Gable: Certainly! Let's compare MCP servers, Agent Skills, and the Claude Agent SDK for Python web applications. We'll cover the core purpose, runtime architecture, when to use each, and the trade-offs.
+Core Purpose
+MCP Servers
+- Core Purpose: Expose functionalities to a model through a protocol.
+- Components:
+- server.py: Defines the tools and permissions.
+- .mcp.json: Configuration file for the Model Control Protocol.
+- PRACTICE_API_TOKEN: Token for authentication and authorization.
+Agent Skills
+- Core Purpose: Provide reusable workflows and procedures for specific tasks.
+- Components:
+- SKILL.md: Contains the description, steps, and example usage of the skill.
+- Supporting files (templates, scripts, etc.).
+Claude Agent SDK
+- Core Purpose: Facilitate the execution of skills through a standardized interface.
+- Components:
+- run_mcp_skill.py: Script to run skills defined in MCP format.
+Runtime Architecture
+MCP Servers
+- Architecture: A server-based approach where server.py defines the logic and .mcp.json specifies the configurations.
+- Execution: Runs as a standalone server process, handling requests and enforcing permissions.
+Agent Skills
+- Architecture: Structured as a collection of reusable skills defined in SKILL.md files.
+- Execution: Skills can be executed independently or orchestrated together to achieve a larger goal.
+Claude Agent SDK
+- Architecture: Provides a Python script to interface with skills defined in MCP format.
+- Execution: Acts as a bridge between the user and the skills, allowing for easy invocation and management.
+When to Use Each
+MCP Servers
+- Use Case: When you need to define and enforce a protocol for accessing and manipulating a model.
+- Examples: Authentication, authorization, and control over model functionalities.
+Agent Skills
+- Use Case: When you want to encapsulate specific tasks or workflows into reusable components.
+- Examples: Code review, note-taking, and automated workflows.
+Claude Agent SDK
+- Use Case: When you need a standardized way to run and manage skills defined in MCP format.
+- Examples: Automating the execution of skills in a controlled manner.
+Trade-offs
+MCP Servers
+- Pros:
+- Well-defined protocol for model access.
+- Strong control over permissions and authentication.
+- Cons:
+- More complex to set up and maintain.
+- Requires a dedicated server infrastructure.
+Agent Skills
+- Pros:
+- Highly modular and reusable.
+- Easy to extend and customize.
+- Cons:
+- May require more manual orchestration for complex tasks.
+- Less standardized compared to MCP servers.
+Claude Agent SDK
+- Pros:
+- Simplifies the invocation of skills.
+- Provides a consistent interface for running skills.
+- Cons:
+- Dependent on the availability of the SDK.
+- Limited flexibility compared to custom skill implementations.
+Comparison Table
+Table
+I will now write this comparison to a Markdown file named runs/automation1_mcp_vs_skills.md.
+# Comparison of MCP Servers vs. Agent Skills vs. Claude Agent SDK
+
+## Core Purpose
+- **MCP Servers**: Expose functionalities to a model through a protocol.
+- **Agent Skills**: Encapsulate specific tasks into reusable components.
+- **Claude Agent SDK**: Facilitate the execution of skills defined in MCP format.
+
+## Runtime Architecture
+- **MCP Servers**: Server-based approach with `server.py` defining logic and `.mcp.json` specifying configurations.
+- **Agent Skills**: Modular, script-based approach with `SKILL.md` defining the workflow.
+- **Claude Agent SDK**: Script-based interface for running skills.
+
+## When to Use Each
+- **MCP Servers**: Use when you need to define and enforce a protocol for accessing and manipulating a model.
+- **Agent Skills**: Use when you want to encapsulate specific tasks or workflows into reusable components.
+- **Claude Agent SDK**: Use when you need a standardized way to run and manage skills defined in MCP format.
+
+## Trade-offs
+- **MCP Servers**:
+  - Pros: Well-defined protocol for model access, strong control over permissions and authentication.
+  - Cons: More complex to set up and maintain, requires a dedicated server infrastructure.
+- **Agent Skills**:
+  - Pros: Highly modular and reusable, easy to extend and customize.
+  - Cons: May require more manual orchestration for complex tasks, less standardized compared to MCP servers.
+- **Claude Agent SDK**:
+  - Pros: Simplifies the invocation of skills, provides a consistent interface for running skills.
+  - Cons: Dependent on the availability of the SDK, limited flexibility compared to custom skill implementations.
+Let's write this to the file.
+[12/1/2026 10:09 PM] Gable in reply to Gable Brown:
+> ‎⁨Compare MCP servers (server.py + .mcp.json +...
+I have successfully created the file /opt/data/runs/automation1_mcp_vs_skills.md containing the comparison of MCP Servers, Agent Skills, and the Claude Agent SDK for Python web applications.
+
+Here is the file path:
+
+/opt/data/runs/automation1_mcp_vs_skills.md
+
+
+Would you like to proceed with another task or do you have any other requests?
+[12/1/2026 10:10 PM] Gable Brown: Update runs/automation1_mcp_vs_skills.md to put a Markdown comparison table right below the title and add a 4-bullet checklist for choosing between an MCP server, an Agent Skill, or both in a Python web framework final project.
+[12/1/2026 10:10 PM] Gable: Sure, let's update the file /opt/data/runs/automation1_mcp_vs_skills.md to include a Markdown comparison table right below the title and add a 4-bullet checklist for choosing between an MCP server, an Agent Skill, or both in a Python web framework final project.
+Here is the updated content:
+# Comparison of MCP Servers vs. Agent Skills vs. Claude Agent SDK
+
+## Comparison Table
+
+| Component             | MCP Servers                                       | Agent Skills                                      | Claude Agent SDK                                 |
+|-----------------------|---------------------------------------------------|---------------------------------------------------|---------------------------------------------------|
+| **Core Purpose**      | Expose functionalities to a model                | Encapsulate specific tasks into reusable components | Facilitate execution of skills defined in MCP   |
+| **Runtime Architecture** | Server-based approach                            | Modular, script-based approach                    | Script-based interface for skill execution       |
+| **When to Use**       | Need for strict protocol enforcement              | Desire for reusable workflows                      | Standardized skill execution                     |
+| **Trade-offs**        | Complexity in setup and maintenance               | Modularity and flexibility                         | Dependency on SDK availability                    |
+
+## Checklist for Choosing Between MCP Server, Agent Skill, or Both
+
+- **Define strict protocols**: Use MCP Servers if you need a well-defined protocol for accessing and manipulating a model.
+- **Reusable workflows**: Opt for Agent Skills if you want to encapsulate specific tasks into reusable components.
+- **Standardized execution**: Utilize the Claude Agent SDK for simplifying the invocation of skills and providing a consistent interface.
+- **Flexibility and Control**: Consider using both MCP Servers and Agent Skills for projects requiring both strict protocol enforcement and flexible, modular workflows.
+I will now update the file with the new content.
+[12/1/2026 10:10 PM] Gable in reply to Gable Brown:
+> ‎⁨Update runs/automation1_mcp_vs_skills.md to put a Markdown...
+I have successfully updated the file /opt/data/runs/automation1_mcp_vs_skills.md to include a Markdown comparison table and a checklist for choosing between MCP Servers, Agent Skills, and the Claude Agent SDK in a Python web framework final project.
+
+Here is the file path:
+
+/opt/data/runs/automation1_mcp_vs_skills.md
+
+
+Would you like to proceed with another task or do you have any other requests?
+[12/1/2026 10:23 PM] Gable in reply to Gable Brown:
+> ‎⁨Edit /opt/data/runs/automation3_project_checklist.md to split...
+Context length exceeded: max compression attempts (3) reached.
